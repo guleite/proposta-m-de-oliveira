@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>M de Oliveira Advogados &amp; Associados · Direito Público em Brasília</title>
+<meta name="description" content="Escritório de advocacia em Brasília desde 2001. Contencioso e consultoria em Direito Público, com atuação no STF, STJ, TST e TCU.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..700&family=Hanken+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#13202F;
+  --tinta-2:#1C2C40;
+  --ouro:#C9A55A;
+  --ouro-claro:#E4CD96;
+  --ouro-escuro:#9C7C3C;
+  --papel:#F1F1EE;
+  --concreto:#D8D9D4;
+  --ripado:#2E221A;
+  --texto:#26303C;
+  --apagado:#68717C;
+  --branco:#FFFFFF;
+  --serif:'Bodoni Moda', 'Didot', Georgia, serif;
+  --sans:'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --pad:clamp(1.25rem, 4vw, 4rem);
+  --max:1320px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--texto);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.01em;margin:0;font-optical-sizing:auto}
+h2{font-size:clamp(2rem,3.4vw,3.25rem)}
+p{margin:0 0 1em}
+
+/* ---------- Botões ---------- */
+.btn{display:inline-flex;align-items:center;gap:.75rem;padding:1rem 1.6rem;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:.98rem;text-decoration:none;letter-spacing:.01em;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease)}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn-ouro{background:var(--ouro);color:var(--tinta)}
+.btn-ouro:hover{background:var(--ouro-claro)}
+.btn-linha{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-linha:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-tinta{background:var(--tinta);color:#fff}
+.btn-tinta:hover{background:var(--tinta-2)}
+
+/* ---------- Cabeçalho ---------- */
+.topo{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s var(--ease),box-shadow .4s var(--ease),transform .5s var(--ease)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;gap:2rem;max-width:none}
+.topo.solido{background:rgba(19,32,47,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(201,165,90,.25)}
+.topo.solido .wrap{height:72px}
+.topo.oculto{transform:translateY(-100%)}
+.marca{display:flex;align-items:center;gap:.85rem;text-decoration:none;color:#fff}
+.marca svg.mono{width:40px;height:40px;flex:none}
+.marca .nome{display:flex;flex-direction:column;line-height:1}
+.marca .nome b{font-family:var(--serif);font-weight:500;font-size:1.25rem;color:var(--ouro-claro);letter-spacing:-.005em}
+.marca .nome small{font-family:var(--serif);font-size:.56rem;letter-spacing:.2em;color:rgba(228,205,150,.75);margin-top:.3rem}
+.menu{display:flex;align-items:center;gap:clamp(1.4rem,2vw,2.2rem)}
+.menu a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.9rem;position:relative;padding:.3rem 0}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ouro);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.menu a:hover{color:#fff}
+.menu a:hover::after{transform:scaleX(1);transform-origin:left}
+.topo .btn{padding:.75rem 1.25rem;font-size:.9rem}
+.abre-menu{display:none;background:none;border:0;width:44px;height:44px;padding:10px;color:#fff}
+.abre-menu span{display:block;height:1.5px;background:currentColor;margin:6px 0;transition:transform .4s var(--ease),opacity .3s}
+body.menu-aberto .abre-menu span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+body.menu-aberto .abre-menu span:nth-child(2){opacity:0}
+body.menu-aberto .abre-menu span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* ---------- Hero: a foto do Congresso fatiada em colunas ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;background:var(--tinta);color:#fff;overflow:hidden;isolation:isolate}
+.colunas{position:absolute;inset:0;z-index:-2;background:var(--tinta) url('https://images.unsplash.com/photo-1591297545337-212cc106ee6f?auto=format&fit=crop&w=2200&q=80') center 60%/cover}
+.js .colunas{background-image:none}
+.coluna{position:absolute;top:0;bottom:0;overflow:hidden;will-change:transform,clip-path}
+.coluna .foto{position:absolute;top:-8%;height:116%;background:url('https://images.unsplash.com/photo-1591297545337-212cc106ee6f?auto=format&fit=crop&w=2200&q=80') center 60%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(19,32,47,.55) 0%,rgba(19,32,47,0) 28%),
+  linear-gradient(0deg,rgba(19,32,47,.96) 0%,rgba(19,32,47,.7) 34%,rgba(19,32,47,0) 70%),
+  linear-gradient(90deg,rgba(19,32,47,.55) 0%,rgba(19,32,47,0) 60%)}
+.hero-conteudo{position:absolute;inset:0;padding:clamp(120px,16vh,170px) var(--pad) clamp(3rem,8vh,5.5rem);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2rem}
+.hero .local{display:flex;align-items:center;gap:.9rem;font-size:.9rem;color:var(--ouro-claro);margin-bottom:1.4rem}
+.hero .local::before{content:"";width:42px;height:1px;background:var(--ouro)}
+.hero h1{font-size:clamp(2.5rem,min(5vw,8.4vh),5.25rem);font-weight:400;line-height:1.04;letter-spacing:-.015em}
+.hero h1 .linha{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .linha > span{display:block}
+.hero h1 em{font-style:italic;font-weight:400}
+.hero .sub{max-width:44ch;margin:1.6rem 0 2.2rem;font-size:clamp(.98rem,1.05vw,1.08rem);color:rgba(255,255,255,.8);line-height:1.7}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-lado{display:flex;flex-direction:column;align-items:flex-end;gap:1.4rem;text-align:right;font-size:.85rem;color:rgba(255,255,255,.62)}
+.hero-lado .coord{font-family:var(--serif);font-style:italic;font-size:1rem;color:rgba(255,255,255,.75)}
+.rolar{display:flex;flex-direction:column;align-items:center;gap:.6rem;color:rgba(255,255,255,.7);text-decoration:none;font-size:.8rem}
+.rolar i{display:block;width:1px;height:64px;background:rgba(255,255,255,.22);position:relative;overflow:hidden}
+.rolar i::after{content:"";position:absolute;left:0;top:0;width:1px;height:40%;background:var(--ouro);animation:desce 2.4s var(--ease) infinite}
+@keyframes desce{0%{transform:translateY(-100%)}100%{transform:translateY(260%)}}
+
+/* ---------- Manifesto ---------- */
+.manifesto{padding:clamp(6rem,14vw,12rem) 0 clamp(5rem,10vw,9rem)}
+.manifesto .grade{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(2rem,5vw,5rem)}
+.manifesto .rotulo{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ouro-escuro);padding-top:.7rem;border-top:1px solid var(--concreto)}
+.manifesto .frase{font-family:var(--serif);font-size:clamp(1.5rem,2.5vw,2.4rem);line-height:1.3;max-width:34ch;letter-spacing:-.015em;color:var(--tinta);font-weight:450;margin:0}
+.manifesto .frase .p{transition:opacity .2s}
+.fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(4rem,8vw,7rem);border-top:1px solid var(--concreto)}
+.fato{padding:2rem 2rem 0 0}
+.fato + .fato{padding-left:2rem;border-left:1px solid var(--concreto)}
+.fato strong{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,4vw,3.8rem);line-height:1;color:var(--tinta);letter-spacing:-.03em}
+.fato strong sup{font-size:.45em;color:var(--ouro-escuro);vertical-align:top;position:relative;top:.25em;margin-left:.05em}
+.fato p{margin:1rem 0 0;max-width:30ch;color:var(--apagado);font-size:.98rem}
+
+/* ---------- Valores (faixa em movimento) ---------- */
+.faixa{background:var(--tinta);color:var(--ouro-claro);padding:1.4rem 0;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(201,165,90,.3);border-bottom:1px solid rgba(201,165,90,.3)}
+.faixa .trilho{display:inline-flex;animation:corre 38s linear infinite}
+.faixa span{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,1.9vw,1.7rem);padding:0 2rem;display:inline-flex;align-items:center;gap:4rem}
+.faixa span::after{content:"";width:10px;height:10px;border:1px solid var(--ouro);transform:rotate(45deg)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* ---------- O caminho de uma causa ---------- */
+.caminho{background:var(--tinta);color:#fff;position:relative}
+.caminho-pin{min-height:100vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,6rem);padding:clamp(6rem,10vh,8rem) var(--pad) clamp(3rem,6vh,5rem);max-width:var(--max);margin:0 auto;align-items:center}
+.caminho-texto h2{color:#fff;font-size:clamp(2rem,3.2vw,3rem)}
+.caminho-texto > p{color:rgba(255,255,255,.68);max-width:42ch;margin:1.4rem 0 2.6rem}
+.etapas-box{position:relative}
+.etapas{list-style:none;margin:0;padding:0 0 0 2.2rem;position:relative}
+.etapas-box::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:1px;background:rgba(255,255,255,.18)}
+.etapas-box .progresso{position:absolute;left:5px;top:.4rem;width:1px;height:calc(100% - .8rem);background:var(--ouro);transform-origin:top;transform:scaleY(0)}
+.etapa{position:relative;padding:.85rem 0;cursor:default}
+.etapa::before{content:"";position:absolute;left:calc(-2.2rem + 1px);top:1.25rem;width:9px;height:9px;border:1px solid rgba(255,255,255,.4);background:var(--tinta);transform:rotate(45deg);transition:background .4s,border-color .4s}
+.etapa .cab{display:flex;align-items:baseline;gap:1rem}
+.etapa .num{font-family:var(--serif);font-style:italic;color:var(--ouro);font-size:1rem;width:1.8rem;flex:none}
+.etapa h3{font-size:clamp(1.1rem,1.4vw,1.3rem);color:rgba(255,255,255,.5);transition:color .4s}
+.etapa .desc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease),opacity .5s;opacity:0}
+.etapa .desc > div{overflow:hidden}
+.etapa .desc p{margin:.7rem 0 .3rem 2.8rem;color:rgba(255,255,255,.72);font-size:.98rem;max-width:44ch}
+.etapa.ativa h3{color:#fff}
+.etapa.ativa::before,.etapa.feita::before{background:var(--ouro);border-color:var(--ouro)}
+.etapa.ativa .desc{grid-template-rows:1fr;opacity:1}
+.caminho-visual{position:relative;height:min(68vh,620px);border-radius:2px;overflow:hidden;background:var(--tinta-2)}
+.caminho-visual figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s var(--ease)}
+.caminho-visual figure.ativa{opacity:1}
+.caminho-visual img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 6s linear}
+.caminho-visual figure.ativa img{transform:scale(1)}
+.caminho-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(19,32,47,.85),rgba(19,32,47,0) 55%)}
+.caminho-visual .grande{position:absolute;right:1.8rem;top:1.2rem;z-index:2;font-family:var(--serif);font-style:italic;font-size:clamp(4rem,7vw,6.5rem);line-height:1;color:var(--ouro-claro);opacity:.95}
+.caminho-visual .legenda{position:absolute;left:1.8rem;bottom:1.8rem;z-index:2;font-size:.9rem;color:rgba(255,255,255,.8);max-width:28ch}
+
+/* ---------- Áreas de atuação: a pasta com divisórias ---------- */
+.areas{padding:clamp(6rem,12vw,10rem) 0;--aba:clamp(180px,16vw,236px);--folha:#FDFDFB}
+.areas-cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:3rem;align-items:end;margin-bottom:clamp(3.5rem,6vw,5rem)}
+.areas-cab h2{color:var(--tinta)}
+.areas-cab p{color:var(--apagado);max-width:44ch;margin:0}
+.pasta{position:relative;margin-right:var(--aba);height:clamp(560px,72vh,640px)}
+/* capa da pasta e folhas de baixo */
+.pasta::before{content:"";position:absolute;inset:16px -10px -18px 14px;background:var(--tinta);border-radius:4px;transform:rotate(-1.1deg);box-shadow:0 40px 70px -30px rgba(19,32,47,.55)}
+.pasta::after{content:"";position:absolute;inset:6px 4px -7px -4px;background:#E9E8E3;border-radius:3px;transform:rotate(.6deg);box-shadow:0 2px 6px rgba(19,32,47,.12)}
+.folhas{position:absolute;inset:0;z-index:2}
+.folha{position:absolute;inset:0;background:var(--folha);border-radius:3px;box-shadow:0 2px 8px rgba(19,32,47,.1),0 30px 60px -36px rgba(19,32,47,.4);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:auto 1fr;column-gap:clamp(2rem,4vw,4rem);padding:clamp(1.6rem,2.6vw,2.4rem) clamp(1.8rem,3.4vw,3.4rem) clamp(2rem,3vw,2.8rem);opacity:0;visibility:hidden;transform:translateY(26px) rotate(.5deg);transition:opacity .5s var(--ease),transform .8s var(--ease),visibility 0s .8s}
+.folha.ativa{opacity:1;visibility:visible;transform:none;z-index:2;transition:opacity .6s .12s var(--ease),transform .9s .12s var(--ease),visibility 0s}
+.folha.saindo{opacity:0;visibility:visible;z-index:3;transform:translate(-40px,-34px) rotate(-3deg);transition:opacity .55s var(--ease),transform .75s var(--ease)}
+.folha-topo{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding-bottom:.9rem;margin-bottom:clamp(1.4rem,2.6vw,2.2rem);border-bottom:1px solid var(--concreto);font-size:.82rem;color:var(--apagado)}
+.folha-topo b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.05rem;color:var(--ouro-escuro)}
+.folha-texto{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.folha-texto .onde{font-size:.86rem;color:var(--ouro-escuro);margin-bottom:.6rem}
+.folha-texto h3{font-size:clamp(1.6rem,2.4vw,2.35rem);color:var(--tinta);margin-bottom:1rem}
+.folha-texto p{color:var(--texto);max-width:46ch;margin-bottom:1.3rem}
+.folha-texto ul{list-style:none;margin:0 0 1.7rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.4rem}
+.folha-texto li{position:relative;padding-left:1.1rem;font-size:.92rem;line-height:1.45;color:var(--texto)}
+.folha-texto li::before{content:"";position:absolute;left:0;top:.5em;width:5px;height:5px;background:var(--ouro);transform:rotate(45deg)}
+.folha-texto .btn{align-self:flex-start;padding:.85rem 1.3rem;font-size:.92rem}
+/* foto anexada com clipe */
+.anexo{position:relative;margin:0;align-self:center;height:min(100%,400px)}
+.anexo .foto{position:absolute;inset:0;overflow:hidden;border:9px solid #fff;transform:rotate(1.8deg);box-shadow:0 18px 34px -16px rgba(19,32,47,.5),0 1px 3px rgba(19,32,47,.15)}
+.anexo img{width:100%;height:100%;object-fit:cover}
+.folha.ativa .anexo .foto{animation:assenta .9s .2s var(--ease) both}
+@keyframes assenta{from{transform:rotate(6deg) translate(30px,-10px);opacity:0}to{transform:rotate(1.8deg);opacity:1}}
+.anexo .clipe{position:absolute;top:-22px;right:26%;z-index:3;width:20px;height:60px;border:2.5px solid var(--ouro-escuro);border-radius:11px;transform:rotate(5deg)}
+.anexo .clipe::after{content:"";position:absolute;left:3px;right:3px;top:9px;bottom:-2px;border:2.5px solid var(--ouro-escuro);border-top:0;border-radius:0 0 8px 8px}
+.anexo .doc{position:absolute;left:-12px;top:22px;z-index:2;background:var(--tinta);color:var(--ouro-claro);font-family:var(--serif);font-style:italic;font-size:.92rem;padding:.3rem .8rem}
+/* carimbo de protocolo */
+.carimbo{position:absolute;right:46%;bottom:clamp(1.6rem,2.8vw,2.6rem);z-index:4;padding:.45rem .85rem .5rem;border:2px solid #A88A4A;outline:1px solid #A88A4A;outline-offset:3px;color:#A88A4A;font-family:var(--serif);text-align:center;line-height:1.15;opacity:0;transform:rotate(-9deg);pointer-events:none}
+.carimbo b{display:block;font-size:1rem;font-weight:600;letter-spacing:.1em}
+.carimbo small{display:block;font-size:.64rem;letter-spacing:.16em;margin-top:.2rem}
+.folha.ativa .carimbo{animation:carimba .45s .85s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes carimba{0%{opacity:0;transform:rotate(-9deg) scale(1.9)}100%{opacity:.92;transform:rotate(-9deg) scale(1)}}
+/* divisórias */
+.divisorias{position:absolute;top:26px;bottom:26px;left:100%;width:var(--aba);display:flex;flex-direction:column;gap:6px;z-index:1}
+.aba{all:unset;box-sizing:border-box;flex:1;display:flex;align-items:center;gap:.7rem;padding:0 1rem 0 1.6rem;background:var(--tinta);color:rgba(255,255,255,.78);border-radius:0 7px 7px 0;cursor:pointer;font-size:.86rem;line-height:1.25;transform:translateX(-12px);transition:transform .45s var(--ease),background .3s,color .3s}
+.aba i{font-family:var(--serif);font-style:italic;color:var(--ouro);width:1.9rem;flex:none;font-size:.98rem}
+.aba:hover{transform:translateX(-2px);background:var(--tinta-2);color:#fff}
+.aba[aria-selected="true"]{background:var(--folha);color:var(--tinta);font-weight:600;transform:translateX(-12px);box-shadow:8px 8px 18px -12px rgba(19,32,47,.35);position:relative;z-index:3}
+.aba[aria-selected="true"] i{color:var(--ouro-escuro)}
+.aba:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+
+/* ---------- Fundador ---------- */
+.fundador{background:var(--ripado);color:#EDE6DA;position:relative;overflow:hidden}
+.fundador::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 22px,rgba(0,0,0,.12) 22px 24px);pointer-events:none}
+.fundador .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2.5rem,6vw,7rem);padding-top:clamp(6rem,11vw,10rem);padding-bottom:clamp(6rem,11vw,10rem);position:relative;align-items:center}
+.retrato{position:relative;aspect-ratio:4/5.4;max-height:760px}
+.retrato .ripas{position:absolute;inset:0;display:flex;gap:0;overflow:hidden}
+.retrato .ripa{flex:1;overflow:hidden;position:relative}
+.retrato .ripa i{position:absolute;top:0;bottom:0;background:url('https://mdeoliveira.adv.br/wp-content/uploads/2023/08/marconi-rotated.jpg') center 18%/cover no-repeat}
+.retrato figcaption{position:absolute;left:-1px;bottom:-1px;background:var(--ouro);color:var(--tinta);padding:.8rem 1.1rem;font-size:.82rem;font-weight:600;line-height:1.35}
+.fundador h2{color:#fff;font-size:clamp(1.9rem,3vw,2.8rem)}
+.fundador .cargo{font-family:var(--serif);font-style:italic;color:var(--ouro-claro);font-size:1.25rem;margin:.8rem 0 2rem}
+.fundador .lema{margin:0 0 2.4rem;padding:0 0 0 1.6rem;border-left:1px solid var(--ouro);font-family:var(--serif);font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.35;color:#fff;max-width:34ch}
+.fundador .bio{color:rgba(237,230,218,.78);max-width:56ch}
+.linha-tempo{list-style:none;margin:2.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(201,165,90,.35)}
+.linha-tempo li{padding:1.2rem 1.2rem 0 0;font-size:.92rem;color:rgba(237,230,218,.75);line-height:1.5}
+.linha-tempo li + li{padding-left:1.2rem;border-left:1px solid rgba(201,165,90,.2)}
+.linha-tempo b{display:block;font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--ouro-claro);margin-bottom:.4rem}
+.registro{margin-top:2.2rem;font-size:.88rem;color:rgba(237,230,218,.6)}
+
+/* ---------- O escritório (galeria horizontal) ---------- */
+.escritorio{background:var(--papel);overflow:hidden}
+.escritorio-pin{height:100vh;display:flex;flex-direction:column;justify-content:center;padding:clamp(5rem,9vh,7rem) 0 clamp(2rem,5vh,4rem)}
+.escritorio-cab{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:clamp(1.8rem,4vh,3rem)}
+.escritorio-cab h2{color:var(--tinta)}
+.escritorio-cab p{max-width:38ch;color:var(--apagado);margin:0}
+.trilho-fotos{display:flex;gap:clamp(1rem,2vw,1.8rem);padding:0 var(--pad);width:max-content;will-change:transform}
+.quadro{margin:0;flex:none;position:relative}
+.quadro .moldura{height:clamp(280px,52vh,520px);overflow:hidden;border-radius:2px;background:var(--concreto)}
+.quadro img{height:100%;width:auto;object-fit:cover;transform:scale(1.04);transition:transform 1.2s var(--ease)}
+.quadro:hover img{transform:scale(1)}
+.quadro figcaption{display:flex;gap:.8rem;align-items:baseline;margin-top:.9rem;font-size:.9rem;color:var(--apagado)}
+.quadro figcaption b{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--tinta);font-size:1.1rem}
+.quadro.texto{width:min(420px,80vw);display:flex;flex-direction:column;justify-content:center;padding-right:2rem}
+.quadro.texto p{font-family:var(--serif);font-size:clamp(1.2rem,1.7vw,1.55rem);line-height:1.25;color:var(--tinta)}
+.quadro.texto small{font-size:.92rem;color:var(--apagado);line-height:1.6}
+
+/* ---------- Alerta contra golpes ---------- */
+.alerta{background:var(--concreto);padding:clamp(5rem,10vw,8rem) 0;position:relative;overflow:hidden}
+.alerta .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.selo{position:relative;width:min(100%,340px);aspect-ratio:1;margin:0 auto}
+.selo svg.giro{width:100%;height:100%;animation:gira 40s linear infinite}
+.selo .centro{position:absolute;inset:22%;border-radius:50%;background:var(--tinta);display:grid;place-items:center;color:var(--ouro)}
+.selo .centro svg{width:42%}
+@keyframes gira{to{transform:rotate(360deg)}}
+.alerta h2{color:var(--tinta);font-size:clamp(1.8rem,2.8vw,2.7rem);max-width:20ch}
+.alerta .intro{margin:1.4rem 0 2.2rem;max-width:58ch;color:var(--texto)}
+.regras{list-style:none;margin:0 0 2.4rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid rgba(19,32,47,.25)}
+.regras li{padding:1.2rem 1.4rem 0 0;font-size:.95rem;color:var(--texto)}
+.regras li + li{padding-left:1.4rem;border-left:1px solid rgba(19,32,47,.15)}
+.regras b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:500;color:var(--tinta);margin-bottom:.4rem}
+
+/* ---------- Contato ---------- */
+.contato{position:relative;color:#fff;background:var(--tinta);overflow:hidden;isolation:isolate}
+.contato .fundo{position:absolute;inset:-10% 0;z-index:-2;background:url('https://images.unsplash.com/photo-1594640705123-4009f76b1afd?auto=format&fit=crop&w=2200&q=80') center/cover}
+.contato::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(19,32,47,.55),rgba(19,32,47,.92) 62%)}
+.contato .wrap{padding-top:clamp(6rem,12vw,11rem);padding-bottom:clamp(4rem,7vw,6rem)}
+.contato h2{font-size:clamp(2.4rem,4.6vw,4.4rem);font-weight:400;line-height:1.02;max-width:13ch;color:#fff}
+.contato .chamada{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:3rem;align-items:end;margin-bottom:clamp(4rem,8vw,6rem)}
+.contato .chamada p{color:rgba(255,255,255,.75);max-width:40ch}
+.canais{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(201,165,90,.4)}
+.canal{padding:1.6rem 1.6rem 0 0;text-decoration:none;display:block}
+.canal + .canal{padding-left:1.6rem;border-left:1px solid rgba(255,255,255,.12)}
+.canal span{display:block;font-size:.85rem;color:var(--ouro-claro);margin-bottom:.5rem}
+.canal b{font-family:var(--serif);font-weight:400;font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.35;display:block}
+a.canal:hover b{color:var(--ouro-claro)}
+.mapa{margin-top:clamp(3rem,6vw,5rem);height:340px;border-radius:2px;overflow:hidden;filter:grayscale(1) contrast(1.05) brightness(.85);border:1px solid rgba(255,255,255,.1)}
+.mapa iframe{width:100%;height:100%;border:0}
+
+/* ---------- Rodapé ---------- */
+.rodape{background:#0D1722;color:rgba(255,255,255,.55);font-size:.88rem;padding:3rem 0}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem;align-items:center}
+.rodape nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+.rodape a{text-decoration:none}
+.rodape a:hover{color:#fff}
+
+/* ---------- Botão flutuante de WhatsApp ---------- */
+.zap{position:fixed;right:clamp(1rem,2.5vw,2rem);bottom:clamp(1rem,2.5vw,2rem);z-index:60;display:flex;align-items:center;gap:0;background:var(--tinta);color:#fff;border:1px solid rgba(201,165,90,.55);border-radius:999px;padding:6px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transition:transform .5s var(--ease),opacity .4s}
+.zap .ico{width:52px;height:52px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none;position:relative}
+.zap .ico::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid #25D366;animation:pulsa 2.6s var(--ease) infinite}
+.zap .ico svg{width:28px;height:28px;fill:#fff}
+.zap .txt{max-width:0;overflow:hidden;white-space:nowrap;font-weight:600;font-size:.95rem;transition:max-width .6s var(--ease),padding .6s var(--ease)}
+.zap:hover .txt,.zap.mostra .txt{max-width:220px;padding:0 1.1rem 0 .9rem}
+@keyframes pulsa{0%{transform:scale(.9);opacity:.9}80%,100%{transform:scale(1.35);opacity:0}}
+body.modal-on .zap{opacity:0;pointer-events:none}
+
+/* ---------- Pop-up de qualificação ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1rem;visibility:hidden}
+.modal.on{visibility:visible}
+.modal .veu{position:absolute;inset:0;background:rgba(13,23,34,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;transition:opacity .5s var(--ease)}
+.modal.on .veu{opacity:1}
+.caixa{position:relative;width:min(640px,100%);max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow:auto;background:var(--papel);border-radius:4px;box-shadow:0 40px 80px -20px rgba(0,0,0,.55);transform:translateY(30px) scale(.97);opacity:0;transition:transform .6s var(--ease),opacity .45s var(--ease)}
+.modal.on .caixa{transform:none;opacity:1}
+.caixa-topo{background:var(--tinta);color:#fff;padding:1.6rem 1.8rem 1.4rem;position:sticky;top:0;z-index:2}
+.caixa-topo .linha1{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.caixa-topo .linha1 span{font-family:var(--serif);font-style:italic;color:var(--ouro-claro);font-size:1.05rem}
+.fechar{background:none;border:1px solid rgba(255,255,255,.25);width:38px;height:38px;border-radius:50%;color:#fff;display:grid;place-items:center;transition:border-color .3s,background .3s}
+.fechar:hover{border-color:var(--ouro);background:rgba(201,165,90,.12)}
+.fechar svg{width:14px;height:14px}
+.passos{display:flex;gap:5px;margin-top:1.2rem;height:26px;align-items:flex-end}
+.passos i{flex:1;height:100%;background:rgba(255,255,255,.12);transform-origin:bottom;transform:scaleY(.25);transition:transform .7s var(--ease),background .5s}
+.passos i.ok{transform:scaleY(1);background:var(--ouro)}
+.passos i.atual{transform:scaleY(.6);background:var(--ouro-claro)}
+.caixa-corpo{padding:2rem 1.8rem 1.8rem}
+.passo{display:none}
+.passo.on{display:block;animation:entra .55s var(--ease)}
+@keyframes entra{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.passo h3{font-size:clamp(1.4rem,3vw,1.75rem);color:var(--tinta);margin-bottom:.5rem}
+.passo .ajuda{color:var(--apagado);font-size:.95rem;margin-bottom:1.4rem}
+.opcoes{display:grid;gap:.55rem}
+.opcao{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;text-align:left;background:#fff;border:1px solid var(--concreto);border-radius:3px;padding:1rem 1.1rem;font-size:1rem;color:var(--tinta);transition:border-color .3s,background .3s,transform .4s var(--ease)}
+.opcao::after{content:"";width:16px;height:16px;border-radius:50%;border:1px solid var(--concreto);flex:none;transition:background .3s,border-color .3s,box-shadow .3s}
+.opcao:hover{border-color:var(--ouro);transform:translateX(4px)}
+.opcao[aria-pressed="true"]{border-color:var(--tinta);background:var(--tinta);color:#fff}
+.opcao[aria-pressed="true"]::after{background:var(--ouro);border-color:var(--ouro);box-shadow:inset 0 0 0 3px var(--tinta)}
+.campo{display:block;margin-bottom:1rem}
+.campo span{display:block;font-size:.88rem;font-weight:600;color:var(--tinta);margin-bottom:.4rem}
+.campo input,.campo textarea{width:100%;font:inherit;font-size:1rem;color:var(--tinta);background:#fff;border:1px solid var(--concreto);border-radius:3px;padding:.85rem 1rem;transition:border-color .3s}
+.campo textarea{min-height:96px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--ouro);box-shadow:0 0 0 3px rgba(201,165,90,.2)}
+.campo .erro{display:none;color:#A0332B;font-size:.85rem;margin-top:.35rem}
+.campo.invalido input{border-color:#A0332B}
+.campo.invalido .erro{display:block}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.aviso{font-size:.85rem;color:var(--apagado);background:#fff;border-left:2px solid var(--ouro);padding:.8rem 1rem;margin:1.2rem 0 0}
+.aviso.urgente{border-left-color:#A0332B;color:var(--texto)}
+.caixa-pe{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:0 1.8rem 1.8rem}
+.voltar{background:none;border:0;color:var(--apagado);font-size:.95rem;padding:.6rem 0;display:inline-flex;align-items:center;gap:.5rem}
+.voltar:hover{color:var(--tinta)}
+.voltar[hidden]{display:inline-flex;visibility:hidden}
+#avancar[hidden]{display:none}
+.resumo{background:#fff;border:1px solid var(--concreto);border-radius:3px;padding:1.1rem 1.2rem;margin-bottom:1rem}
+.resumo dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;font-size:.93rem}
+.resumo dt{color:var(--apagado)}
+.resumo dd{margin:0;color:var(--tinta);font-weight:600}
+.caixa-pe[hidden],.fim[hidden],.caixa-corpo[hidden]{display:none}
+.fim{padding:2.6rem 1.8rem 2rem;text-align:center}
+.fim .check{width:84px;height:84px;margin:0 auto 1.4rem;display:block}
+.fim .check circle{fill:none;stroke:var(--ouro);stroke-width:2;stroke-dasharray:227;stroke-dashoffset:227;transform:rotate(-90deg);transform-origin:center}
+.fim .check path{fill:none;stroke:var(--tinta);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:50;stroke-dashoffset:50}
+.fim.on .check circle{animation:traco .9s var(--ease) forwards}
+.fim.on .check path{animation:traco .6s .7s var(--ease) forwards}
+@keyframes traco{to{stroke-dashoffset:0}}
+.fim h3{font-size:clamp(1.5rem,3vw,1.9rem);color:var(--tinta);margin-bottom:.7rem}
+.fim h3:focus{outline:none}
+.fim > p{color:var(--texto);max-width:44ch;margin:0 auto 1.6rem}
+.fim .resumo{text-align:left}
+.fim-acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:1.4rem}
+.btn-contorno{border-color:rgba(19,32,47,.25);color:var(--tinta);background:transparent}
+.btn-contorno:hover{border-color:var(--tinta);background:#fff}
+
+/* ---------- Estados iniciais de animação (só com JS) ---------- */
+.js .revela{opacity:0;transform:translateY(36px)}
+.js .hero .local,.js .hero .sub,.js .hero .acoes,.js .hero-lado{opacity:0}
+.js .hero h1 .linha > span{transform:translateY(105%)}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1080px){
+  .menu{display:none}
+  .abre-menu{display:block}
+  .topo .btn-ouro{display:none}
+  body.menu-aberto .menu{display:flex;position:fixed;inset:0;background:var(--tinta);flex-direction:column;justify-content:center;align-items:flex-start;padding:0 var(--pad);gap:1.4rem;z-index:-1}
+  body.menu-aberto .menu a{font-family:var(--serif);font-size:2.2rem;color:#fff}
+  body.menu-aberto .topo{background:var(--tinta);backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media (max-width:900px){
+  .hero-conteudo{grid-template-columns:1fr}
+  .hero-lado{display:none}
+  .manifesto .grade{grid-template-columns:1fr}
+  .manifesto .rotulo{border-top:0;padding-top:0}
+  .fatos{grid-template-columns:1fr}
+  .fato,.fato + .fato{padding:1.8rem 0;border-left:0;border-bottom:1px solid var(--concreto)}
+  .caminho-pin{grid-template-columns:1fr;min-height:0}
+  .caminho-visual{display:none}
+  .etapa .desc{grid-template-rows:1fr;opacity:1}
+  .etapa h3{color:#fff}
+  .etapas-box .progresso{transform:scaleY(1)}
+  .areas-cab{grid-template-columns:1fr;gap:1.4rem}
+  .pasta{margin-right:0;height:auto;display:flex;flex-direction:column}
+  .divisorias{order:-1}
+  .pasta::before,.pasta::after{display:none}
+  .divisorias{position:relative;left:auto;top:auto;bottom:auto;width:auto;flex-direction:row;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:4px}
+  .divisorias::-webkit-scrollbar{display:none}
+  .aba,.aba:hover,.aba[aria-selected="true"]{flex:none;transform:none;padding:.8rem 1rem;border-radius:7px 7px 0 0;white-space:nowrap;box-shadow:none}
+  .folhas{position:relative;inset:auto}
+  .folha{position:relative;display:none;grid-template-columns:1fr;padding:1.4rem 1.2rem 2rem;border-radius:0 0 3px 3px}
+  .folha.ativa{display:grid}
+  .folha.saindo{display:none}
+  .folha-topo{margin-bottom:1.2rem}
+  .anexo{order:-1;height:210px;margin:.4rem .4rem 1.8rem}
+  .folha-topo{order:-2}
+  .folha-texto ul{grid-template-columns:1fr}
+  .carimbo{top:auto;bottom:1rem;right:1rem;transform:rotate(-9deg) scale(.8)}
+  .fundador .wrap{grid-template-columns:1fr}
+  .retrato{max-width:460px;width:100%}
+  .linha-tempo{grid-template-columns:1fr}
+  .linha-tempo li,.linha-tempo li + li{padding:1rem 0;border-left:0;border-bottom:1px solid rgba(201,165,90,.2)}
+  .escritorio-pin{height:auto;padding:5rem 0}
+  .escritorio-cab{flex-direction:column;align-items:flex-start}
+  .trilho-fotos{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:1rem}
+  .quadro{scroll-snap-align:start}
+  .quadro .moldura{height:300px}
+  .alerta .wrap{grid-template-columns:1fr}
+  .selo{width:200px;margin:0}
+  .regras{grid-template-columns:1fr}
+  .regras li,.regras li + li{padding:1rem 0;border-left:0;border-bottom:1px solid rgba(19,32,47,.12)}
+  .contato .chamada{grid-template-columns:1fr;gap:1.6rem}
+  .canais{grid-template-columns:1fr 1fr}
+  .canal,.canal + .canal{padding:1.4rem 1rem 1.4rem 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .duas{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .marca .nome small{display:none}
+  .marca .nome b{font-size:1.2rem}
+  .marca svg.mono{width:40px;height:40px}
+  .canais{grid-template-columns:1fr}
+  .hero .btn{width:100%;justify-content:center}
+  .zap .ico{width:48px;height:48px}
+  .zap.mostra .txt,.zap:hover .txt{max-width:0;padding:0}
+  .caixa-corpo{padding:1.6rem 1.2rem 1.2rem}
+  .caixa-topo{padding:1.2rem 1.2rem 1rem}
+  .caixa-pe{padding:0 1.2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js .revela{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- Monograma vetorial: dois quadrados e o M, que no logo original é feito de colunas -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="monograma" viewBox="0 0 64 64">
+    <rect x="16" y="16" width="46" height="46" fill="#9C8257"/>
+    <rect x="2" y="2" width="46" height="46" fill="#C9A55A"/>
+    <g fill="#fff">
+      <!-- coluna esquerda -->
+      <rect x="12" y="13" width="9" height="2.2"/>
+      <rect x="13.2" y="15.6" width="6.6" height="30"/>
+      <rect x="11" y="45.6" width="11" height="2.4"/>
+      <!-- coluna direita -->
+      <rect x="39" y="13" width="9" height="2.2"/>
+      <rect x="40.2" y="15.6" width="6.6" height="30"/>
+      <rect x="38" y="45.6" width="11" height="2.4"/>
+      <!-- o V do M -->
+      <polygon points="20,15.6 30,36 40.2,15.6 40.2,21 30,41.5 20,21"/>
+    </g>
+    <g fill="#C9A55A" opacity=".55">
+      <rect x="15" y="17" width=".8" height="27"/><rect x="17.1" y="17" width=".8" height="27"/>
+      <rect x="42" y="17" width=".8" height="27"/><rect x="44.1" y="17" width=".8" height="27"/>
+    </g>
+  </symbol>
+  <symbol id="ic-zap" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3zm0 23.62c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.6 10.6 0 0 1 5.4 16c0-5.86 4.77-10.63 10.64-10.63 5.86 0 10.62 4.77 10.62 10.63 0 5.86-4.76 10.62-10.62 10.62zm5.83-7.96c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.21-.19-.32-.02-.5.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.14 3.08 1.3 3.3c.16.2 2.25 3.43 5.44 4.81.76.33 1.35.52 1.81.67.76.24 1.46.2 2 .12.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></symbol>
+  <symbol id="ic-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="M de Oliveira Advogados & Associados, início">
+      <svg class="mono" aria-hidden="true"><use href="#monograma"/></svg>
+      <span class="nome"><b>M de Oliveira</b><small>ADVOGADOS &amp; ASSOCIADOS</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#trajetoria">Como atuamos</a>
+      <a href="#areas">Áreas</a>
+      <a href="#fundador">O fundador</a>
+      <a href="#escritorio">O escritório</a>
+      <a href="#alerta">Alerta contra golpes</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="btn btn-ouro" data-abre-form>Conte o seu caso</button>
+    <button class="abre-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="titulo-hero">
+  <div class="colunas" id="colunas" aria-hidden="true"></div>
+  <div class="hero-conteudo">
+    <div>
+      <p class="local">Brasília, desde 2001</p>
+      <h1 id="titulo-hero">
+        <span class="linha"><span>A última</span></span>
+        <span class="linha"><span>palavra é dita</span></span>
+        <span class="linha"><span><em>em Brasília.</em></span></span>
+      </h1>
+      <p class="sub">Contencioso e consultoria em Direito Público, com atuação diária perante o STF, o STJ, o TST e o TCU. Acompanhamos a sua causa do primeiro documento ao último recurso.</p>
+      <div class="acoes">
+        <button class="btn btn-ouro" data-abre-form>Conte o seu caso <svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+        <a class="btn btn-linha" href="#areas">Ver áreas de atuação</a>
+      </div>
+    </div>
+    <div class="hero-lado">
+      <span class="coord">15°47′S, 47°52′O</span>
+      <a class="rolar" href="#manifesto">Role<i></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="wrap">
+    <div class="grade">
+      <p class="rotulo">Quem somos</p>
+      <p class="frase" id="frase">Uma causa não termina na sentença. Termina quando o último tribunal decide, e é aqui, a poucos quilômetros da Praça dos Três Poderes, que essa decisão acontece. Há mais de vinte anos, o M de Oliveira conhece cada etapa desse caminho.</p>
+    </div>
+    <div class="fatos">
+      <div class="fato revela"><strong data-conta="20">0<sup>+</sup></strong><p>anos de advocacia em Direito Público, com sede própria em Brasília.</p></div>
+      <div class="fato revela"><strong data-conta="17">0</strong><p>anos do fundador à frente de um núcleo dedicado exclusivamente aos Tribunais Superiores.</p></div>
+      <div class="fato revela"><strong data-conta="4">0</strong><p>cortes onde atuamos todos os dias: STF, STJ, TST e Tribunal de Contas da União.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-label="Nossos valores">
+  <div class="trilho" aria-hidden="true">
+    <span>Comprometimento</span><span>Eficiência</span><span>Responsabilidade</span><span>Ética</span><span>Honestidade</span><span>Transparência</span><span>Inovação</span>
+    <span>Comprometimento</span><span>Eficiência</span><span>Responsabilidade</span><span>Ética</span><span>Honestidade</span><span>Transparência</span><span>Inovação</span>
+  </div>
+  <p class="sr-only">Comprometimento, eficiência, responsabilidade, ética, honestidade, transparência e inovação.</p>
+</div>
+
+<!-- O CAMINHO DE UMA CAUSA -->
+<section class="caminho" id="trajetoria" aria-labelledby="titulo-caminho">
+  <div class="caminho-pin">
+    <div class="caminho-texto">
+      <h2 id="titulo-caminho">O caminho de uma causa</h2>
+      <p>Em cada instância o trabalho muda, e a estratégia precisa enxergar a próxima. É por isso que pensamos o recurso desde a primeira petição.</p>
+      <div class="etapas-box"><span class="progresso" aria-hidden="true"></span>
+      <ol class="etapas" id="etapas">
+        <li class="etapa ativa" data-i="0">
+          <div class="cab"><span class="num">I</span><h3>Antes do processo</h3></div>
+          <div class="desc"><div><p>Pareceres, análise de risco e atuação em processos administrativos. Muitas causas se resolvem aqui, sem chegar ao Judiciário.</p></div></div>
+        </li>
+        <li class="etapa" data-i="1">
+          <div class="cab"><span class="num">II</span><h3>Primeira instância</h3></div>
+          <div class="desc"><div><p>Mandados de segurança, ações contra a Fazenda Pública e defesas, com a prova e os fundamentos que os tribunais vão exigir depois.</p></div></div>
+        </li>
+        <li class="etapa" data-i="2">
+          <div class="cab"><span class="num">III</span><h3>Tribunais de segundo grau</h3></div>
+          <div class="desc"><div><p>Apelações e agravos no TJDFT, nos TRFs e nos TRTs, com memoriais e sustentação oral.</p></div></div>
+        </li>
+        <li class="etapa" data-i="3">
+          <div class="cab"><span class="num">IV</span><h3>STJ e TST</h3></div>
+          <div class="desc"><div><p>Recursos especiais e de revista, agravos internos e despachos presenciais com os gabinetes dos ministros.</p></div></div>
+        </li>
+        <li class="etapa" data-i="4">
+          <div class="cab"><span class="num">V</span><h3>Supremo Tribunal Federal</h3></div>
+          <div class="desc"><div><p>Recursos extraordinários, repercussão geral e ações constitucionais, onde a causa recebe a última palavra.</p></div></div>
+        </li>
+      </ol></div>
+    </div>
+    <div class="caminho-visual" aria-hidden="true">
+      <figure class="ativa"><img src="https://images.unsplash.com/photo-1505664063603-28e48ca204eb?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1783523206220-58088a2c1f81?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1670956020767-9d06147defda?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1601782007806-42de5253b04d?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1601782000994-aa2099bd26c6?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy"></figure>
+      <span class="legenda" id="legenda">Pareceres e defesa administrativa</span>
+      <span class="grande" id="numeral">I</span>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section class="areas" id="areas" aria-labelledby="titulo-areas">
+  <div class="wrap">
+    <div class="areas-cab">
+      <h2 id="titulo-areas" class="revela">Áreas de atuação</h2>
+      <p class="revela">Sete frentes, todas no Direito Público. Abra uma divisória da pasta para ver o que fazemos em cada uma e falar com o escritório sobre o tema.</p>
+    </div>
+    <div class="pasta" id="pasta">
+      <div class="folhas" id="folhas"></div>
+      <div class="divisorias" id="divisorias" role="tablist" aria-label="Áreas de atuação"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNDADOR -->
+<section class="fundador" id="fundador" aria-labelledby="titulo-fundador">
+  <div class="wrap">
+    <figure class="retrato">
+      <div class="ripas" id="ripas" role="img" aria-label="Retrato do Dr. Marconi Medeiros Marques de Oliveira"></div>
+      <figcaption>OAB/DF 23.360<br>OAB/RN 4.846</figcaption>
+    </figure>
+    <div>
+      <h2 id="titulo-fundador" class="revela">Dr. Marconi Medeiros Marques de Oliveira</h2>
+      <p class="cargo revela">Sócio fundador</p>
+      <p class="lema revela">Uma carreira construída dentro dos Tribunais Superiores, a serviço de quem precisa chegar até eles.</p>
+      <p class="bio revela">Advogado formado pela Universidade de Brasília (UnB) e especialista em Direito Público pelo IDP. Construiu a carreira no contencioso administrativo e judicial de Direito Constitucional, Administrativo e Processual Civil, com atuação perante o STF, o STJ, o TST e o TCU, e na consultoria de projetos de infraestrutura e de negociações de empréstimos internacionais junto ao Banco Mundial.</p>
+      <ol class="linha-tempo revela">
+        <li><b>2001</b>Funda o M de Oliveira Advogados &amp; Associados em Brasília.</li>
+        <li><b>2006 a 2023</b>Chefia o Núcleo Especial junto aos Tribunais Superiores.</li>
+        <li><b>Hoje</b>Integra o Núcleo Recursal da Procuradoria-Geral do Estado do RN.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ESCRITÓRIO -->
+<section class="escritorio" id="escritorio" aria-labelledby="titulo-escritorio">
+  <div class="escritorio-pin">
+    <div class="wrap escritorio-cab">
+      <h2 id="titulo-escritorio">O escritório</h2>
+      <p>Ed. Barão do Rio Branco, no Setor de Indústrias Gráficas. Atendimento presencial com hora marcada.</p>
+    </div>
+    <div class="trilho-fotos" id="trilho">
+      <figure class="quadro"><div class="moldura"><img src="https://mdeoliveira.adv.br/wp-content/uploads/2023/08/barao.jpg" width="870" height="652" alt="Fachada do Edifício Barão do Rio Branco, em Brasília"></div><figcaption><b>Fachada</b>SIG, Quadra 01</figcaption></figure>
+      <figure class="quadro"><div class="moldura"><img src="https://mdeoliveira.adv.br/wp-content/uploads/2023/08/abertura.jpg" width="1920" height="1282" alt="Recepção do escritório com painel em madeira e o logotipo M de Oliveira"></div><figcaption><b>Recepção</b>Sala 201</figcaption></figure>
+      <figure class="quadro"><div class="moldura"><img src="https://mdeoliveira.adv.br/wp-content/uploads/2023/08/sala-800-768x536.jpg" width="768" height="536" alt="Sala de reuniões com mesa de mármore"></div><figcaption><b>Sala de reuniões</b>Atendimento reservado</figcaption></figure>
+      <figure class="quadro"><div class="moldura"><img src="https://mdeoliveira.adv.br/wp-content/uploads/2023/08/atendimento_800-768x513.jpg" width="768" height="513" alt="Área de atendimento da equipe"></div><figcaption><b>Atendimento</b>Equipe de apoio</figcaption></figure>
+      <figure class="quadro"><div class="moldura"><img src="https://mdeoliveira.adv.br/wp-content/uploads/2023/08/arquivo_800-768x506.jpg" width="768" height="506" alt="Estações de trabalho da equipe jurídica"></div><figcaption><b>Equipe jurídica</b>Estações de trabalho</figcaption></figure>
+      <div class="quadro texto"><p>Visitas e reuniões são agendadas pelo WhatsApp ou pelo telefone.</p><small>SIG, Quadra 01, Lotes 495, 505 e 515<br>Ed. Barão do Rio Branco, Sala 201<br>CEP 70610-410, Brasília/DF</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ALERTA -->
+<section class="alerta" id="alerta" aria-labelledby="titulo-alerta">
+  <div class="wrap">
+    <div class="selo" aria-hidden="true">
+      <svg class="giro" viewBox="0 0 200 200">
+        <defs><path id="circulo" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+        <circle cx="100" cy="100" r="96" fill="none" stroke="#13202F" stroke-width=".6"/>
+        <text font-family="Bodoni Moda, serif" font-size="12" fill="#13202F"><textPath href="#circulo" textLength="498" lengthAdjust="spacing">Comunicado oficial · Confirme pelos canais do escritório ·</textPath></text>
+      </svg>
+      <div class="centro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4z"/><path d="M12 8v5M12 16.5v.5"/></svg></div>
+    </div>
+    <div>
+      <h2 id="titulo-alerta" class="revela">O escritório não cobra nenhum valor para liberar precatórios.</h2>
+      <p class="intro revela">Golpistas têm usado o nome de escritórios de advocacia para anunciar falsos créditos judiciais e pedir depósitos antecipados. Se você recebeu uma mensagem assim em nome do M de Oliveira, não pague e fale com a gente antes.</p>
+      <ul class="regras revela">
+        <li><b>Desconfie</b>Mensagens com urgência, boletos ou pedidos de transferência para “liberar” valores.</li>
+        <li><b>Não pague</b>Nenhum depósito é exigido para receber precatório, RPV ou crédito judicial.</li>
+        <li><b>Confirme</b>Use só os canais oficiais: (61) 3568-1900 e (61) 99972-1348.</li>
+      </ul>
+      <a class="btn btn-tinta revela" target="_blank" rel="noopener" href="https://wa.me/5561999721348?text=Ol%C3%A1%2C%20recebi%20uma%20mensagem%20em%20nome%20do%20escrit%C3%B3rio%20e%20quero%20confirmar%20se%20%C3%A9%20verdadeira.">Confirmar uma mensagem <svg aria-hidden="true"><use href="#ic-seta"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato" aria-labelledby="titulo-contato">
+  <div class="fundo" id="fundo-contato" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="chamada">
+      <h2 id="titulo-contato" class="revela">Conte o seu caso.</h2>
+      <div class="revela">
+        <p>Responda quatro perguntas rápidas e siga para o WhatsApp do escritório com o seu caso já organizado. Assim a primeira conversa começa do ponto certo.</p>
+        <button class="btn btn-ouro" data-abre-form>Começar pelo WhatsApp <svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+      </div>
+    </div>
+    <div class="canais">
+      <a class="canal" href="#" data-abre-form><span>WhatsApp</span><b>(61) 99972-1348</b></a>
+      <a class="canal" href="tel:+556135681900"><span>Telefone</span><b>(61) 3568-1900</b></a>
+      <a class="canal" href="mailto:mdeoliveiraadvogados@gmail.com"><span>E-mail</span><b>mdeoliveiraadvogados<br>@gmail.com</b></a>
+      <div class="canal"><span>Endereço</span><b>SIG, Quadra 01, Ed. Barão do Rio Branco, Sala 201</b></div>
+    </div>
+    <div class="mapa">
+      <iframe title="Mapa: Ed. Barão do Rio Branco, SIG Quadra 01, Brasília" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=SIG%20Quadra%201%20Ed.%20Bar%C3%A3o%20do%20Rio%20Branco%20Bras%C3%ADlia&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><svg class="mono" aria-hidden="true"><use href="#monograma"/></svg><span class="nome"><b>M de Oliveira</b><small>ADVOGADOS &amp; ASSOCIADOS</small></span></a>
+    <nav aria-label="Rodapé"><a href="#areas">Áreas</a><a href="#fundador">O fundador</a><a href="#alerta">Alerta contra golpes</a><a href="#contato">Contato</a></nav>
+    <span>© 2026 M de Oliveira Advogados &amp; Associados</span>
+  </div>
+</footer>
+
+
+<!-- Botão flutuante -->
+<button class="zap" id="zap" data-abre-form aria-label="Falar pelo WhatsApp">
+  <span class="ico"><svg aria-hidden="true"><use href="#ic-zap"/></svg></span>
+  <span class="txt">Falar pelo WhatsApp</span>
+</button>
+
+<!-- Pop-up de qualificação -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="veu" data-fecha></div>
+  <div class="caixa" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="caixa-topo">
+      <div class="linha1"><span id="modal-titulo">Atendimento pelo WhatsApp</span>
+        <button class="fechar" data-fecha aria-label="Fechar"><svg viewBox="0 0 14 14"><path d="M1 1l12 12M13 1 1 13" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+      <div class="passos" id="passos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="sr-only" id="passo-status" aria-live="polite"></p>
+    </div>
+    <form class="caixa-corpo" id="form" novalidate>
+      <div class="passo on" data-chave="perfil">
+        <h3>Para quem é o atendimento?</h3>
+        <p class="ajuda">Assim encaminhamos a conversa para quem cuida do seu tipo de caso.</p>
+        <div class="opcoes"></div>
+      </div>
+      <div class="passo" data-chave="area">
+        <h3>Qual é o tema?</h3>
+        <p class="ajuda">Se não souber classificar, escolha a última opção.</p>
+        <div class="opcoes"></div>
+      </div>
+      <div class="passo" data-chave="fase">
+        <h3>Em que ponto está a questão?</h3>
+        <p class="ajuda">Isso ajuda a avaliar o que precisa ser feito primeiro.</p>
+        <div class="opcoes"></div>
+      </div>
+      <div class="passo" data-chave="prazo">
+        <h3>Existe algum prazo correndo?</h3>
+        <p class="ajuda">Prazos curtos recebem prioridade na leitura.</p>
+        <div class="opcoes"></div>
+      </div>
+      <div class="passo" data-chave="dados">
+        <h3>Para finalizar</h3>
+        <p class="ajuda">Seus dados vão só na mensagem do WhatsApp. Este site não guarda nada.</p>
+        <div class="resumo"><dl id="resumo"></dl></div>
+        <div class="duas">
+          <label class="campo" id="campo-nome"><span>Seu nome</span><input name="nome" autocomplete="name" required><em class="erro">Informe seu nome para continuar.</em></label>
+          <label class="campo" id="campo-cidade"><span>Cidade e estado</span><input name="cidade" autocomplete="address-level2" placeholder="Ex.: Natal/RN" required><em class="erro">Informe a cidade e o estado.</em></label>
+        </div>
+        <label class="campo"><span>Resumo do caso (opcional)</span><textarea name="resumo" maxlength="600" placeholder="Em poucas linhas, o que aconteceu e o que você precisa."></textarea></label>
+        <p class="aviso" id="aviso-prazo" hidden></p>
+        <p class="aviso">Lembrete: o escritório nunca pede depósito para liberar precatórios ou créditos judiciais.</p>
+      </div>
+    </form>
+    <div class="fim" id="fim" hidden>
+      <svg class="check" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36"/><path d="M25 41l10 10 20-22"/></svg>
+      <h3 id="fim-titulo" tabindex="-1">Questionário concluído</h3>
+      <p>Abrimos o WhatsApp do escritório em uma nova aba, com o seu caso já descrito. Para concluir o contato, é só tocar em enviar na conversa.</p>
+      <div class="resumo"><dl id="resumo-fim"></dl></div>
+      <div class="fim-acoes">
+        <button class="btn btn-contorno" id="refazer" type="button">Preencher novamente</button>
+      </div>
+    </div>
+    <div class="caixa-pe">
+      <button class="voltar" id="voltar" type="button" hidden>← Voltar</button>
+      <button class="btn btn-tinta" id="avancar" type="button" hidden>Abrir o WhatsApp <svg aria-hidden="true"><use href="#ic-zap"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+'use strict';
+var WHATS = '5561999721348';
+var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var temGsap = !!window.gsap && !!window.ScrollTrigger;
+if (temGsap) gsap.registerPlugin(ScrollTrigger);
+
+/* ---------- Dados das áreas ---------- */
+var U = 'https://images.unsplash.com/';
+var AREAS = [
+  {t:'Tribunais Superiores', onde:'STF, STJ e TST', img:U+'photo-1601782000994-aa2099bd26c6',
+   d:'Atuação direta em Brasília nos recursos que chegam às cortes superiores, para clientes e para escritórios parceiros de outros estados que precisam de presença na capital.',
+   l:['Recursos especial, extraordinário e de revista','Agravos e embargos','Memoriais e despachos com gabinetes','Sustentação oral']},
+  {t:'Direito Administrativo', onde:'União, estados e municípios', img:U+'photo-1670956020767-9d06147defda',
+   d:'Defesa e orientação de pessoas e empresas em processos movidos pela Administração Pública ou contra ela.',
+   l:['Processos administrativos e sancionadores','Improbidade administrativa','Licitações e contratos públicos','Concursos públicos']},
+  {t:'Servidores públicos', onde:'Civis e militares', img:U+'photo-1594057062656-72a8b5e20e6e',
+   d:'Ações e defesas sobre a vida funcional do servidor, do ingresso à aposentadoria.',
+   l:['Remuneração, gratificações e progressões','Processo administrativo disciplinar','Aposentadoria e pensão','Reintegração e remoção']},
+  {t:'Direito Constitucional', onde:'Ações constitucionais', img:U+'photo-1598383566790-e699aaea2bf3',
+   d:'Medidas para proteger direitos diante de atos do poder público, inclusive perante o Supremo.',
+   l:['Mandado de segurança','Ações de controle de constitucionalidade','Reclamações constitucionais','Habeas data e mandado de injunção']},
+  {t:'Tribunal de Contas da União', onde:'TCU', img:U+'photo-1601782007806-42de5253b04d',
+   d:'Defesa de gestores, empresas e entidades em processos de controle externo.',
+   l:['Tomada de contas especial','Defesas e recursos','Auditorias e representações','Acompanhamento de julgamentos']},
+  {t:'Precatórios e Fazenda Pública', onde:'Execuções contra o Estado', img:U+'photo-1479142506502-19b3a3b7ff33',
+   d:'Acompanhamento do crédito judicial até o pagamento, sem cobrança antecipada para “liberação”.',
+   l:['Cumprimento de sentença contra a Fazenda','Precatórios e RPVs','Cálculos e impugnações','Ordem cronológica e preferências']},
+  {t:'Consultoria em Direito Público', onde:'Pareceres e contratos', img:U+'photo-1736383173563-30f833812031',
+   d:'Orientação preventiva para quem contrata com o poder público ou estrutura projetos de infraestrutura.',
+   l:['Pareceres jurídicos','Contratos e concessões','Projetos de infraestrutura','Financiamentos com organismos internacionais']}
+];
+var ROMANOS = ['I','II','III','IV','V','VI','VII'];
+
+/* ---------- Monta a pasta de áreas ---------- */
+var folhasBox = document.getElementById('folhas'), abasBox = document.getElementById('divisorias');
+function dois(n){ return (n<10?'0':'')+n; }
+AREAS.forEach(function(a,i){
+  var on = i===0;
+  var aba = document.createElement('button');
+  aba.type='button'; aba.className='aba'; aba.id='aba-'+i;
+  aba.setAttribute('role','tab'); aba.setAttribute('aria-selected', on); aba.setAttribute('aria-controls','folha-'+i);
+  aba.tabIndex = on ? 0 : -1;
+  aba.innerHTML = '<i aria-hidden="true">'+ROMANOS[i]+'</i><span>'+a.t+'</span>';
+  abasBox.appendChild(aba);
+  var f = document.createElement('article');
+  f.className = 'folha' + (on ? ' ativa' : ''); f.id='folha-'+i;
+  f.setAttribute('role','tabpanel'); f.setAttribute('aria-labelledby','aba-'+i);
+  f.innerHTML =
+    '<header class="folha-topo"><span>Área de atuação '+ROMANOS[i]+' de VII</span><b>fls. '+dois(i+1)+'</b></header>'+
+    '<div class="folha-texto">'+
+      '<span class="onde">'+a.onde+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p>'+
+      '<ul>'+a.l.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>'+
+      '<button type="button" class="btn btn-tinta" data-abre-form data-area="'+a.t+'">Falar sobre este tema <svg aria-hidden="true"><use href="#ic-seta"/></svg></button>'+
+    '</div>'+
+    '<figure class="anexo" aria-hidden="true"><span class="clipe"></span><span class="doc">Doc. '+dois(i+1)+'</span>'+
+      '<div class="foto"><img src="'+a.img+'?auto=format&fit=crop&w=1000&q=75" alt="" loading="lazy"></div></figure>'+
+    '<div class="carimbo" aria-hidden="true"><b>PROTOCOLADO</b><small>BRASÍLIA/DF</small></div>';
+  folhasBox.appendChild(f);
+});
+var abas = abasBox.querySelectorAll('.aba'), folhas = folhasBox.querySelectorAll('.folha'), folhaAtual = 0;
+function abreFolha(i, foco){
+  if (i === folhaAtual) return;
+  var velha = folhas[folhaAtual];
+  velha.classList.remove('ativa'); velha.classList.add('saindo');
+  setTimeout(function(){ velha.classList.remove('saindo'); }, 760);
+  folhas[i].classList.add('ativa');
+  abas.forEach(function(b,k){ b.setAttribute('aria-selected', k===i); b.tabIndex = k===i ? 0 : -1; });
+  folhaAtual = i;
+  if (foco) abas[i].focus();
+  if (window.innerWidth <= 900) abas[i].scrollIntoView({block:'nearest', inline:'center', behavior:'smooth'});
+}
+abas.forEach(function(b,i){ b.addEventListener('click', function(){ abreFolha(i); }); });
+abasBox.addEventListener('keydown', function(e){
+  var n = abas.length, i = folhaAtual, alvo = null;
+  if (e.key==='ArrowDown'||e.key==='ArrowRight') alvo = (i+1)%n;
+  else if (e.key==='ArrowUp'||e.key==='ArrowLeft') alvo = (i-1+n)%n;
+  else if (e.key==='Home') alvo = 0; else if (e.key==='End') alvo = n-1;
+  if (alvo !== null){ e.preventDefault(); abreFolha(alvo, true); }
+});
+
+/* ---------- Hero: colunas ---------- */
+var colunas = document.getElementById('colunas');
+function montaColunas(){
+  var n = window.innerWidth < 600 ? 4 : window.innerWidth < 1000 ? 5 : 7;
+  var gap = window.innerWidth < 600 ? 3 : 5;
+  colunas.innerHTML = '';
+  var w = colunas.clientWidth;
+  for (var i=0;i<n;i++){
+    var c = document.createElement('div');
+    c.className = 'coluna';
+    var esq = i*w/n, larg = w/n;
+    c.style.left = esq+'px'; c.style.width = larg+'px';
+    c.style.clipPath = 'inset(0 '+(i===n-1?0:gap/2)+'px 0 '+(i===0?0:gap/2)+'px)';
+    var f = document.createElement('div');
+    f.className = 'foto'; f.style.width = w+'px'; f.style.left = (-esq)+'px';
+    c.appendChild(f); colunas.appendChild(c);
+  }
+  return n;
+}
+var nCol = montaColunas();
+var largAnterior = window.innerWidth;
+window.addEventListener('resize', function(){
+  if (Math.abs(window.innerWidth - largAnterior) < 40) return;
+  largAnterior = window.innerWidth;
+  nCol = montaColunas();
+  if (temGsap && !reduz) paralaxeColunas();
+});
+
+function paralaxeColunas(){
+  ScrollTrigger.getAll().filter(function(t){return t.vars.id==='col';}).forEach(function(t){t.kill();});
+  colunas.querySelectorAll('.coluna').forEach(function(c,i){
+    var meio = (nCol-1)/2, dist = Math.abs(i-meio);
+    gsap.to(c, {yPercent: 6 + dist*7, ease:'none', scrollTrigger:{id:'col', trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+  });
+}
+
+/* ---------- Animações ---------- */
+function mostraTudo(){
+  document.querySelectorAll('.revela,.hero .local,.hero .sub,.hero .acoes,.hero-lado').forEach(function(e){e.style.opacity=1;e.style.transform='none';});
+  document.querySelectorAll('.hero h1 .linha > span').forEach(function(e){e.style.transform='none';});
+  document.querySelectorAll('[data-conta]').forEach(function(e){ e.firstChild.nodeValue = e.dataset.conta; });
+}
+
+if (!temGsap || reduz){
+  mostraTudo();
+  montaRipas(false);
+} else {
+  /* entrada do hero: as colunas sobem uma a uma, do centro para as bordas */
+  var cols = colunas.querySelectorAll('.coluna .foto');
+  var tl = gsap.timeline({defaults:{ease:'expo.out'}});
+  tl.from(cols, {yPercent:100, duration:1.6, stagger:{each:.09, from:'center'}})
+    .from(cols, {scale:1.25, duration:2.4, ease:'power3.out'}, 0)
+    .to('.hero h1 .linha > span', {y:0, duration:1.3, stagger:.12}, .7)
+    .to('.hero .local', {opacity:1, duration:1}, .9)
+    .fromTo('.hero .sub, .hero .acoes', {opacity:0, y:24}, {opacity:1, y:0, duration:1.1, stagger:.12}, 1.15)
+    .to('.hero-lado', {opacity:1, duration:1}, 1.5);
+  paralaxeColunas();
+  gsap.to('.hero-conteudo', {yPercent:-18, opacity:.2, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+
+  /* manifesto: as palavras se acendem conforme a leitura */
+  var frase = document.getElementById('frase');
+  frase.innerHTML = frase.textContent.split(' ').map(function(p){return '<span class="p">'+p+'</span>';}).join(' ');
+  gsap.fromTo(frase.querySelectorAll('.p'), {opacity:.14}, {opacity:1, stagger:.1, ease:'none',
+    scrollTrigger:{trigger:frase, start:'top 78%', end:'bottom 42%', scrub:true}});
+
+  /* números */
+  document.querySelectorAll('[data-conta]').forEach(function(el){
+    var alvo = +el.dataset.conta, o = {v:0};
+    ScrollTrigger.create({trigger:el, start:'top 85%', once:true, onEnter:function(){
+      gsap.to(o, {v:alvo, duration:1.8, ease:'power2.out', onUpdate:function(){ el.firstChild.nodeValue = Math.round(o.v); }});
+    }});
+  });
+
+  /* entradas discretas */
+  gsap.utils.toArray('.revela').forEach(function(el){
+    gsap.to(el, {opacity:1, y:0, duration:1.1, ease:'power3.out', scrollTrigger:{trigger:el, start:'top 88%'}});
+  });
+
+  /* áreas: a pasta chega à mesa e as divisórias deslizam para fora */
+  var tlPasta = gsap.timeline({scrollTrigger:{trigger:'#pasta', start:'top 78%'}});
+  tlPasta.from('#pasta', {y:70, rotation:-1.5, opacity:0, duration:1.2, ease:'expo.out', clearProps:'transform,opacity'})
+         .from('.aba', {xPercent:-60, opacity:0, duration:.8, stagger:.07, ease:'power3.out', clearProps:'transform,opacity'}, .35);
+
+  /* contato: paralaxe do fundo */
+  gsap.to('#fundo-contato', {yPercent:12, ease:'none', scrollTrigger:{trigger:'.contato', start:'top bottom', end:'bottom top', scrub:true}});
+
+  var mm = gsap.matchMedia();
+  mm.add('(min-width: 901px)', function(){
+    /* O caminho de uma causa: seção fixa, a causa sobe de instância conforme a rolagem */
+    var etapas = document.querySelectorAll('.etapa');
+    var figs = document.querySelectorAll('.caminho-visual figure');
+    var numeral = document.getElementById('numeral');
+    var legenda = document.getElementById('legenda');
+    var LEG = ['Pareceres e defesa administrativa','Petição inicial e produção de prova','Apelação, agravo e sustentação oral','Recurso especial e recurso de revista','Recurso extraordinário e ações constitucionais'];
+    var atual = -1;
+    function marca(i){
+      if (i === atual) return; atual = i;
+      etapas.forEach(function(e,k){ e.classList.toggle('ativa', k===i); e.classList.toggle('feita', k<i); });
+      figs.forEach(function(f,k){ f.classList.toggle('ativa', k===i); });
+      numeral.textContent = ROMANOS[i]; legenda.textContent = LEG[i];
+      gsap.fromTo(numeral, {yPercent:30, opacity:0}, {yPercent:0, opacity:.95, duration:.8, ease:'expo.out'});
+    }
+    var st = ScrollTrigger.create({
+      trigger:'.caminho', start:'top top', end:'+=' + (window.innerHeight*3.2), pin:'.caminho-pin', scrub:true,
+      onUpdate:function(s){
+        gsap.set('.etapas-box .progresso', {scaleY:s.progress});
+        marca(Math.min(4, Math.floor(s.progress*5)));
+      }
+    });
+    marca(0);
+
+    /* O escritório: galeria anda na horizontal */
+    var trilho = document.getElementById('trilho');
+    var dist = function(){ return Math.max(0, trilho.scrollWidth - window.innerWidth); };
+    var tw = gsap.to(trilho, {x:function(){return -dist();}, ease:'none',
+      scrollTrigger:{trigger:'.escritorio', start:'top top', end:function(){return '+='+dist();}, pin:'.escritorio-pin', scrub:1, invalidateOnRefresh:true}});
+    return function(){ st.kill(); tw.kill(); gsap.set(trilho,{x:0}); };
+  });
+
+  montaRipas(true);
+}
+
+/* ---------- Retrato em ripas (eco do painel de madeira do escritório) ---------- */
+function montaRipas(anima){
+  var box = document.getElementById('ripas');
+  var n = 6; box.innerHTML = '';
+  for (var i=0;i<n;i++){ var r = document.createElement('div'); r.className='ripa'; r.innerHTML='<i></i>'; box.appendChild(r); }
+  function ajusta(){
+    var W = box.clientWidth, gap = 0, w = W/n;
+    box.querySelectorAll('.ripa i').forEach(function(im,i){ im.style.width = W+'px'; im.style.left = -(i*(w+gap))+'px'; });
+  }
+  ajusta(); window.addEventListener('resize', ajusta);
+  if (anima){
+    gsap.fromTo(box.querySelectorAll('.ripa'), {clipPath:'inset(100% 0% 0% 0%)'}, {clipPath:'inset(0% 0% 0% 0%)', duration:1.4, stagger:.08, ease:'expo.out',
+      scrollTrigger:{trigger:box, start:'top 75%'}});
+    gsap.fromTo(box.querySelectorAll('.ripa i'), {scale:1.18}, {scale:1, duration:2, ease:'power3.out', scrollTrigger:{trigger:box, start:'top 75%'}});
+  }
+}
+
+/* ---------- Cabeçalho ---------- */
+var topo = document.getElementById('topo'), ultimoY = 0;
+window.addEventListener('scroll', function(){
+  var y = window.scrollY;
+  topo.classList.toggle('solido', y > 60);
+  topo.classList.toggle('oculto', y > 500 && y > ultimoY && !document.body.classList.contains('menu-aberto'));
+  ultimoY = y;
+  if (y > window.innerHeight*.8) zap.classList.add('mostra');
+}, {passive:true});
+var abreMenu = document.querySelector('.abre-menu');
+abreMenu.addEventListener('click', function(){
+  var on = document.body.classList.toggle('menu-aberto');
+  abreMenu.setAttribute('aria-expanded', on);
+});
+document.querySelectorAll('.menu a').forEach(function(a){ a.addEventListener('click', function(){ document.body.classList.remove('menu-aberto'); abreMenu.setAttribute('aria-expanded', false); }); });
+
+/* ---------- Pop-up de qualificação ---------- */
+var zap = document.getElementById('zap');
+setTimeout(function(){ zap.classList.add('mostra'); setTimeout(function(){ if (window.scrollY < 50) zap.classList.remove('mostra'); }, 4000); }, 2600);
+
+var OPCOES = {
+  perfil:['Para mim, como pessoa física','Sou servidor(a) público(a)','Para a minha empresa','Para um órgão ou ente público','Sou advogado(a) e busco parceria em Brasília'],
+  area: AREAS.map(function(a){return a.t;}).concat(['Ainda não sei dizer']),
+  fase:['Ainda não há processo','Processo administrativo em andamento','Processo na primeira instância','Recurso em tribunal (TJ, TRF ou TRT)','Já está no STJ, no TST ou no STF','Processo no Tribunal de Contas'],
+  prazo:['Sim, vence em até 5 dias','Sim, vence ainda este mês','Não há prazo no momento','Não sei informar']
+};
+var ROT = {perfil:'Perfil', area:'Tema', fase:'Fase', prazo:'Prazo'};
+var modal = document.getElementById('modal'), form = document.getElementById('form');
+var passos = form.querySelectorAll('.passo'), barras = document.querySelectorAll('#passos i');
+var voltar = document.getElementById('voltar'), avancar = document.getElementById('avancar');
+var status = document.getElementById('passo-status');
+var resp = {}, passo = 0, ultimoFoco = null;
+
+passos.forEach(function(p){
+  var k = p.dataset.chave, box = p.querySelector('.opcoes'); if(!box) return;
+  OPCOES[k].forEach(function(txt){
+    var b = document.createElement('button'); b.type='button'; b.className='opcao'; b.textContent=txt; b.setAttribute('aria-pressed','false');
+    b.addEventListener('click', function(){
+      box.querySelectorAll('.opcao').forEach(function(o){o.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true'); resp[k] = txt;
+      setTimeout(function(){ vai(passo+1); }, 260);
+    });
+    box.appendChild(b);
+  });
+});
+
+function vai(i){
+  passo = Math.max(0, Math.min(passos.length-1, i));
+  passos.forEach(function(p,k){ p.classList.toggle('on', k===passo); });
+  barras.forEach(function(b,k){ b.className = k<passo ? 'ok' : (k===passo ? 'atual' : ''); });
+  voltar.hidden = passo===0;
+  avancar.hidden = passo!==passos.length-1;
+  status.textContent = 'Etapa '+(passo+1)+' de '+passos.length;
+  if (passo === passos.length-1){
+    document.getElementById('resumo').innerHTML = Object.keys(ROT).map(function(k){ return resp[k] ? '<dt>'+ROT[k]+'</dt><dd>'+resp[k]+'</dd>' : ''; }).join('');
+    var av = document.getElementById('aviso-prazo');
+    if (resp.prazo && resp.prazo.indexOf('5 dias')>-1){ av.hidden=false; av.className='aviso urgente'; av.textContent='Prazo curto: informe a data exata do vencimento logo no início da conversa.'; }
+    else av.hidden = true;
+  }
+  var alvo = passos[passo].querySelector('[aria-pressed="true"]') || passos[passo].querySelector('.opcao, input');
+  if (alvo) setTimeout(function(){ alvo.focus({preventScroll:true}); }, 60);
+  modal.querySelector('.caixa').scrollTop = 0;
+}
+
+var fim = document.getElementById('fim'), pe = document.querySelector('.caixa-pe');
+function limpa(){
+  resp = {}; form.reset();
+  form.hidden = false; pe.hidden = false; fim.hidden = true; fim.classList.remove('on');
+  form.querySelectorAll('.opcao').forEach(function(o){o.setAttribute('aria-pressed','false');});
+  form.querySelectorAll('.campo').forEach(function(c){c.classList.remove('invalido');});
+}
+function abre(area){
+  ultimoFoco = document.activeElement;
+  limpa();
+  modal.classList.add('on'); modal.setAttribute('aria-hidden','false');
+  document.body.classList.add('modal-on'); document.body.style.overflow='hidden';
+  if (area){
+    resp.area = area;
+    var b = Array.prototype.find.call(form.querySelectorAll('[data-chave="area"] .opcao'), function(o){return o.textContent===area;});
+    if (b) b.setAttribute('aria-pressed','true');
+  }
+  vai(0);
+}
+function fecha(){
+  modal.classList.remove('on'); modal.setAttribute('aria-hidden','true');
+  document.body.classList.remove('modal-on'); document.body.style.overflow='';
+  if (ultimoFoco) ultimoFoco.focus({preventScroll:true});
+}
+document.addEventListener('click', function(e){
+  var g = e.target.closest('[data-abre-form]');
+  if (g){ e.preventDefault(); abre(g.dataset.area); return; }
+  if (e.target.closest('[data-fecha]')) fecha();
+});
+document.addEventListener('keydown', function(e){
+  if (!modal.classList.contains('on')) return;
+  if (e.key === 'Escape') fecha();
+  if (e.key === 'Tab'){
+    var f = Array.prototype.filter.call(modal.querySelectorAll('button, input, textarea, a[href]'), function(x){ return x.offsetParent !== null && !x.hidden; });
+    var a = f[0], z = f[f.length-1];
+    if (e.shiftKey && document.activeElement === a){ e.preventDefault(); z.focus(); }
+    else if (!e.shiftKey && document.activeElement === z){ e.preventDefault(); a.focus(); }
+  }
+});
+voltar.addEventListener('click', function(){ vai(passo-1); });
+form.addEventListener('submit', function(e){ e.preventDefault(); envia(); });
+avancar.addEventListener('click', envia);
+
+function envia(){
+  var nome = form.nome.value.trim(), cidade = form.cidade.value.trim(), res = form.resumo.value.trim();
+  document.getElementById('campo-nome').classList.toggle('invalido', !nome);
+  document.getElementById('campo-cidade').classList.toggle('invalido', !cidade);
+  if (!nome){ form.nome.focus(); return; }
+  if (!cidade){ form.cidade.focus(); return; }
+  var linhas = [
+    'Olá! Vim pelo site do escritório M de Oliveira e gostaria de atendimento.',
+    '',
+    '*Nome:* '+nome,
+    '*Cidade/UF:* '+cidade,
+    '*Perfil:* '+(resp.perfil||'-'),
+    '*Tema:* '+(resp.area||'-'),
+    '*Fase:* '+(resp.fase||'-'),
+    '*Prazo:* '+(resp.prazo||'-')
+  ];
+  if (res) linhas.push('', '*Resumo:* '+res);
+  var url = 'https://wa.me/'+WHATS+'?text='+encodeURIComponent(linhas.join('\n'));
+  window.open(url, '_blank', 'noopener');
+  concluido(url, nome, cidade);
+}
+function concluido(url, nome, cidade){
+  form.hidden = true; pe.hidden = true; fim.hidden = false;
+  var linhas = [['Nome', nome], ['Cidade/UF', cidade]].concat(Object.keys(ROT).filter(function(k){return resp[k];}).map(function(k){return [ROT[k], resp[k]];}));
+  var dl = document.getElementById('resumo-fim'); dl.innerHTML = '';
+  linhas.forEach(function(l){ var dt=document.createElement('dt'), dd=document.createElement('dd'); dt.textContent=l[0]; dd.textContent=l[1]; dl.appendChild(dt); dl.appendChild(dd); });
+  barras.forEach(function(b){ b.className = 'ok'; });
+  status.textContent = 'Questionário concluído';
+  modal.querySelector('.caixa').scrollTop = 0;
+  requestAnimationFrame(function(){ fim.classList.add('on'); document.getElementById('fim-titulo').focus({preventScroll:true}); });
+}
+document.getElementById('refazer').addEventListener('click', function(){ limpa(); vai(0); });
+})();
+</script>
+</body>
+</html>
